@@ -97,7 +97,7 @@ const Footer: React.FC = () => {
 
         <div className="mt-40 pt-12 border-t border-gray-100 flex flex-col md:flex-row items-center justify-between gap-8 text-sm text-gray-400 font-medium">
           <div className="flex items-center gap-10">
-            <p>© 2024 Balendu Rawat. Systems Architect.</p>
+            <p>© Balendu Rawat. Systems Architect.</p>
             <p className="hidden md:block">Efficiency through Intelligence.</p>
           </div>
           <div className="flex gap-10">
