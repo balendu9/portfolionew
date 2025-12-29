@@ -1,0 +1,55 @@
+
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Inkflow AI",
+      "description": "The intelligent writing workspace that combines real-time SEO analysis, deep research, and factual verification in one beautiful interface.",
+      "category": "Productivity",
+      "image": "/public/projects/inkflow.png",
+      "techStack": ["React", "Tailwind", "Vite", "AI", "Realtime search"],
+      "githubUrl": "https://github.com/balendu9",
+      "liveUrl": "https://inkflowai.vercel.app/"
+    },
+    {
+      "id": "2",
+      "title": "My Restaurant POS",
+      "description": "POS and dashboard for restaurant, user, admin, kitchen, and inventory management",
+      "category": "CRM",
+      "image": "/public/projects/restropos.png",
+      "techStack": ["Nextjs", "Storage", "TypeScript"],
+      "githubUrl": "https://github.com/balendu9",
+      "liveUrl": "https://hotelpos.vercel.app/"
+    },
+    {
+      "id": "3",
+      "title": "Green Eco Plate",
+      "description": "Enter your recipie, and find out how much carbon footprint it leaves. Helping make restaurants eco friendly.",
+      "category": "AI / Productivity",
+      "image": "/public/projects/ecoplate.png",
+      "techStack": ["Next.js", "Database", "AI"],
+      "githubUrl": "https://github.com/balendu9",
+      "liveUrl": "https://greenecoplate.vercel.app/"
+    },
+    {
+      "id": "4",
+      "title": "Find my Idea",
+      "description": "Find ideas to build, get a complete market and product analysis around that idea. Best for solo enterpreneurs.",
+      "category": "Brand Identity",
+      "image": "/public/projects/startupforge.png",
+      "techStack": ["Figma", "Webflow", "Spline"],
+      "githubUrl": "https://github.com/balendu9",
+      "liveUrl": "https://findmystartup.vercel.app/"
+    },
+    {
+      "id": "5",
+      "title": "Green Market",
+      "description": "A Dashboard for green energy buyers and sellers",
+      "category": "FinTech",
+      "image": "/public/projects/greenexchange.png",
+      "techStack": ["Nextjs", "React", "backend"],
+      "githubUrl": "https://github.com/balendu9",
+      "liveUrl": "https://greenexchange.vercel.app/"
+    }
+  ]
+}
