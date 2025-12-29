@@ -37,7 +37,7 @@
       "description": "Find ideas to build, get a complete market and product analysis around that idea. Best for solo enterpreneurs.",
       "category": "Brand Identity",
       "image": "/projects/startupforge.png",
-      "techStack": ["Figma", "Webflow", "Spline"],
+      "techStack": ["Nextjs", "AI", "Realtime analysis"],
       "githubUrl": "https://github.com/balendu9",
       "liveUrl": "https://findmystartup.vercel.app/"
     },
